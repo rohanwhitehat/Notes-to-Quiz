@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply antialiased bg-[#F5F5F0] text-[#2C2C2C] overflow-hidden;
+  }
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #D1D1C7;
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #B8B8AC;
+}
+
+/* Custom scrollbar for notes textarea */
+textarea::-webkit-scrollbar {
+  width: 6px;
+}
+
+textarea::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+textarea::-webkit-scrollbar-thumb {
+  background: #D1D1C7;
+  border-radius: 10px;
+}
+
+textarea::-webkit-scrollbar-thumb:hover {
+  background: #B8B8AC;
+}
+
+.organic-card {
+  @apply bg-white rounded-[32px] border border-[#E5E5DB] shadow-[0_4px_20px_rgba(0,0,0,0.03)];
+}
+
+.organic-button {
+  @apply rounded-full px-6 py-3 font-medium transition-all duration-300;
+}
+
+.organic-button-primary {
+  @apply bg-[#5A5A40] text-white hover:bg-[#4A4A35] shadow-md hover:shadow-lg;
+}
+
+.organic-button-secondary {
+  @apply bg-white text-[#5A5A40] border border-[#5A5A40] hover:bg-[#F5F5F0];
+}
